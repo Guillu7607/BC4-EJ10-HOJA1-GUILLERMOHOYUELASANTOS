@@ -29,7 +29,7 @@ public class Main {
                 ps.executeUpdate();
                 System.out.println("Primera inserción preparada");
 
-                // Inserción 2 (Si el ID 11 ya existe, saltará al catch y hará rollback)
+                // Inserción 2 
                 ps.setInt(1, 11);
                 ps.setString(2, "Carlos");
                 ps.setDouble(3, 3000.0);
